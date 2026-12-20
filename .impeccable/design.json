@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-20T18:08:20+00:00",
+  "title": "Design System: Petropia Ventures",
+  "extensions": {
+    "colorMeta": {
+      "navy": {
+        "role": "primary",
+        "displayName": "Harbour Navy",
+        "canonical": "#0B1A33",
+        "cssVar": "--color-primary",
+        "tonalRamp": [
+          "#0B1A33",
+          "#1A2740",
+          "#23304A",
+          "#394762",
+          "#56647F",
+          "#7F8CA6",
+          "#B9C7E7",
+          "#E6ECF7"
+        ]
+      },
+      "on-navy": {
+        "role": "primary",
+        "displayName": "On Navy",
+        "canonical": "#FFFFFF",
+        "cssVar": "--color-on-primary"
+      },
+      "navy-elevated": {
+        "role": "primary",
+        "displayName": "Navy Elevated",
+        "canonical": "#23304A",
+        "cssVar": "--color-primary-elevated"
+      },
+      "navy-soft": {
+        "role": "primary",
+        "displayName": "Navy Soft",
+        "canonical": "#394762",
+        "cssVar": "--color-primary-soft"
+      },
+      "on-navy-muted": {
+        "role": "primary",
+        "displayName": "Muted Navy Ink",
+        "canonical": "#B9C7E7",
+        "cssVar": "--color-on-primary-muted"
+      },
+      "gold": {
+        "role": "secondary",
+        "displayName": "Metallic Gold",
+        "canonical": "#C9A24B",
+        "cssVar": "--color-secondary",
+        "tonalRamp": [
+          "#3A2A02",
+          "#5A4202",
+          "#795902",
+          "#A07C1F",
+          "#C9A24B",
+          "#EBC166",
+          "#F6DCA0",
+          "#FFEFD4"
+        ]
+      },
+      "gold-light": {
+        "role": "secondary",
+        "displayName": "Gold Light",
+        "canonical": "#EBC166",
+        "cssVar": "--color-secondary-light"
+      },
+      "gold-deep": {
+        "role": "secondary",
+        "displayName": "Deep Gold",
+        "canonical": "#795902",
+        "cssVar": "--color-secondary-dark"
+      },
+      "off-white": {
+        "role": "neutral",
+        "displayName": "Off-White",
+        "canonical": "#F7F7F5",
+        "cssVar": "--color-surface",
+        "tonalRamp": [
+          "#262726",
+          "#454746",
+          "#6B6D6B",
+          "#9A9C9A",
+          "#C6C7C5",
+          "#E2E3E1",
+          "#F1F1EF",
+          "#F7F7F5"
+        ]
+      },
+      "surface-low": {
+        "role": "neutral",
+        "displayName": "Surface Low",
+        "canonical": "#F1F1EF",
+        "cssVar": "--color-surface-low"
+      },
+      "surface-lowest": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#FFFFFF",
+        "cssVar": "--color-surface-lowest"
+      },
+      "surface-container": {
+        "role": "neutral",
+        "displayName": "Surface Container",
+        "canonical": "#E2E3E1",
+        "cssVar": "--color-surface-container"
+      },
+      "outline-subtle": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#E2E3E1",
+        "cssVar": "--color-outline-subtle"
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "#454746",
+        "cssVar": "--color-on-surface-variant"
+      },
+      "error": {
+        "role": "status",
+        "displayName": "Error",
+        "canonical": "#BA1A1A",
+        "cssVar": "--color-error"
+      },
+      "success": {
+        "role": "status",
+        "displayName": "Success",
+        "canonical": "#166534",
+        "cssVar": "--color-success"
+      }
+    },
+    "typographyMeta": {
+      "display-xl": {
+        "displayName": "Display XL",
+        "purpose": "Home hero headline only, uppercase.",
+        "mobile": "34px/42px below 768px"
+      },
+      "display-lg": {
+        "displayName": "Display LG",
+        "purpose": "Inner-page hero title (PageHero).",
+        "mobile": "30px/38px below 768px"
+      },
+      "headline-lg": {
+        "displayName": "Headline LG",
+        "purpose": "Section titles, CTA titles, stat figures.",
+        "mobile": "26px/34px below 768px"
+      },
+      "headline-md": {
+        "displayName": "Headline MD",
+        "purpose": "Sub-section titles in content pages.",
+        "mobile": "24px/32px below 768px"
+      },
+      "headline-sm": {
+        "displayName": "Headline SM",
+        "purpose": "Card titles."
+      },
+      "title-md": {
+        "displayName": "Title MD",
+        "purpose": "Feature titles, industry names, footer column heads."
+      },
+      "body-lg": {
+        "displayName": "Body LG",
+        "purpose": "Hero and CTA subtitles."
+      },
+      "body-md": {
+        "displayName": "Body MD",
+        "purpose": "Running copy and form inputs."
+      },
+      "body-sm": {
+        "displayName": "Body SM",
+        "purpose": "Captions, stat labels, footer links, field errors."
+      },
+      "label-lg": {
+        "displayName": "Label LG",
+        "purpose": "Buttons (uppercase, wider tracking), primary nav, tab pills."
+      },
+      "label-md": {
+        "displayName": "Label MD",
+        "purpose": "Form labels, certificate captions."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-rest",
+        "value": "0 1px 2px rgba(0,0,0,0.05)",
+        "purpose": "Resting cards on light bands (shadow-sm)."
+      },
+      {
+        "name": "card-lift",
+        "value": "0 18px 36px -16px rgba(11,26,51,0.35)",
+        "purpose": "Card hover lift."
+      },
+      {
+        "name": "stats-float",
+        "value": "0 24px 48px -12px rgba(11,26,51,0.45)",
+        "purpose": "Home stats strip overlapping the hero."
+      },
+      {
+        "name": "dropdown",
+        "value": "0 20px 40px -12px rgba(0,0,0,0.5)",
+        "purpose": "Navy nav dropdown panel."
+      }
+    ],
+    "focus": {
+      "value": "2px solid #C9A24B, offset 3px",
+      "purpose": "Global :focus-visible ring; inputs add a 2px gold ring at 30% on focus."
+    },
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Reveals, hero entrance, card image zoom."
+      },
+      {
+        "name": "reveal",
+        "value": "opacity + translateY(18px), 700ms ease-out-expo, 70ms stagger per --reveal-index",
+        "purpose": "Scroll reveal on [data-reveal]; only under prefers-reduced-motion: no-preference and with JS."
+      },
+      {
+        "name": "hero-settle",
+        "value": "scale(1.06) opacity 0.4 to none, 1600ms ease-out-expo",
+        "purpose": "Home hero photo entrance."
+      },
+      {
+        "name": "rise",
+        "value": "translateY(16px) opacity 0 to none, 900ms ease-out-expo, 120ms steps",
+        "purpose": "Home hero copy entrance."
+      },
+      {
+        "name": "control",
+        "value": "150ms ease-out",
+        "purpose": "Button, link and input colour transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px",
+        "note": "display sizes step down below this"
+      },
+      {
+        "name": "lg",
+        "value": "1024px",
+        "note": "desktop nav, hero two-thirds photo"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Gold action button for quotes and CTAs.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">Get a Quote</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;padding:14px 32px;font:600 14px/20px Inter,system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;border:1px solid transparent;transition:background-color 150ms ease-out,color 150ms ease-out,border-color 150ms ease-out,transform 150ms ease-out;cursor:pointer}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:2px solid #C9A24B;outline-offset:3px}.ds-btn-primary{background:#C9A24B;color:#0B1A33}.ds-btn-primary:hover{background:#EBC166}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Gold outline companion to Primary on navy grounds.",
+      "html": "<div class=\"ds-navy\"><a class=\"ds-btn ds-btn-outline\" href=\"#\">Contact Us</a></div>",
+      "css": ".ds-navy{background:#0B1A33;padding:24px}.ds-btn{display:inline-flex;align-items:center;justify-content:center;border-radius:8px;padding:14px 32px;font:600 14px/20px Inter,system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;transition:background-color 150ms ease-out,color 150ms ease-out}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:2px solid #C9A24B;outline-offset:3px}.ds-btn-outline{border:1px solid #C9A24B;color:#C9A24B;background:transparent}.ds-btn-outline:hover{background:#C9A24B;color:#0B1A33}"
+    },
+    {
+      "name": "Dark Button",
+      "kind": "button",
+      "refersTo": "button-dark",
+      "description": "Navy button for actions on light bands.",
+      "html": "<a class=\"ds-btn ds-btn-dark\" href=\"#\">View All Commodities</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;border-radius:8px;padding:14px 32px;font:600 14px/20px Inter,system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;border:none;transition:background-color 150ms ease-out}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:2px solid #C9A24B;outline-offset:3px}.ds-btn-dark{background:#0B1A33;color:#fff}.ds-btn-dark:hover{background:#23304A}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Labelled form control with gold focus and red error state.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-label\" for=\"ds-email\">Email<span class=\"ds-req\" aria-hidden=\"true\"> *</span></label><input class=\"ds-input\" id=\"ds-email\" type=\"email\" placeholder=\"you@company.com\"></div>",
+      "css": ".ds-field{font-family:Inter,system-ui,sans-serif;max-width:360px}.ds-label{display:block;margin-bottom:6px;font-size:12px;line-height:16px;font-weight:600;letter-spacing:.05em;color:#0B1A33}.ds-req{color:#795902}.ds-input{box-sizing:border-box;width:100%;border-radius:8px;border:1px solid #E2E3E1;background:#F7F7F5;padding:12px 16px;font:400 15px/24px Inter,system-ui,sans-serif;color:#0B1A33;outline:none;transition:border-color 150ms,box-shadow 150ms}.ds-input::placeholder{color:rgba(69,71,70,.8)}.ds-input:focus,.ds-input:focus-visible{border-color:#C9A24B;box-shadow:0 0 0 2px rgba(201,162,75,.3)}.ds-input[aria-invalid=true]{border-color:#BA1A1A}"
+    },
+    {
+      "name": "Commodity Tabs",
+      "kind": "chip",
+      "refersTo": "tab-pill",
+      "description": "Round category pills; selected is navy.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\"><button class=\"ds-tab\" role=\"tab\" aria-selected=\"true\">Agricultural</button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\">Metals &amp; Minerals</button></div>",
+      "css": ".ds-tabs{display:flex;gap:8px;flex-wrap:wrap}.ds-tab{border-radius:9999px;padding:10px 24px;font:600 14px/20px Inter,system-ui,sans-serif;letter-spacing:.5px;border:1px solid #E2E3E1;background:#fff;color:#454746;cursor:pointer;transition:background-color 150ms,color 150ms,border-color 150ms}.ds-tab:hover{border-color:#C9A24B}.ds-tab:focus-visible{outline:2px solid #C9A24B;outline-offset:3px}.ds-tab[aria-selected=true]{background:#0B1A33;color:#fff;border-color:#0B1A33}"
+    },
+    {
+      "name": "Commodity Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "White image card with Playfair title; lifts on hover.",
+      "html": "<a class=\"ds-card\" href=\"#\"><div class=\"ds-card-media\"></div><h3 class=\"ds-card-title\">Spices</h3></a>",
+      "css": ".ds-card{display:flex;flex-direction:column;width:260px;overflow:hidden;border-radius:12px;border:1px solid #E2E3E1;background:#fff;color:#0B1A33;text-decoration:none;box-shadow:0 1px 2px rgba(0,0,0,.05);transition:box-shadow 300ms}.ds-card:hover{box-shadow:0 18px 36px -16px rgba(11,26,51,.35)}.ds-card:focus-visible{outline:2px solid #C9A24B;outline-offset:3px}.ds-card-media{height:208px;background:linear-gradient(135deg,#E2E3E1,#C6C7C5)}.ds-card-title{margin:0;padding:16px;text-align:center;font:600 22px/30px 'Playfair Display',Georgia,serif}"
+    },
+    {
+      "name": "Stats Strip",
+      "kind": "custom",
+      "description": "Navy band of figures with gold line icons.",
+      "html": "<div class=\"ds-stats\"><div class=\"ds-stat\"><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"/><path d=\"M2 12h20\"/></svg><div><div class=\"ds-stat-value\">100+</div><div class=\"ds-stat-label\">Countries Served</div></div></div><div class=\"ds-stat\"><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2\"/><path d=\"M15 18H9\"/><path d=\"M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14\"/><circle cx=\"17\" cy=\"18\" r=\"2\"/><circle cx=\"7\" cy=\"18\" r=\"2\"/></svg><div><div class=\"ds-stat-value\">5000+</div><div class=\"ds-stat-label\">Shipments Delivered</div></div></div></div>",
+      "css": ".ds-stats{display:grid;grid-template-columns:repeat(2,1fr);background:#0B1A33;color:#fff;border:1px solid #394762;border-radius:12px;box-shadow:0 24px 48px -12px rgba(11,26,51,.45)}.ds-stat{display:flex;align-items:center;justify-content:center;gap:16px;padding:24px}.ds-stat+.ds-stat{border-left:1px solid #394762}.ds-icon{width:44px;height:44px;color:#C9A24B;flex-shrink:0}.ds-stat-value{font:700 36px/1.25 'Playfair Display',Georgia,serif;font-variant-numeric:tabular-nums lining-nums}.ds-stat-label{font:400 13px/20px Inter,system-ui,sans-serif;color:#B9C7E7}"
+    },
+    {
+      "name": "Primary Navigation",
+      "kind": "nav",
+      "description": "Sticky navy header links with gold active underline and Get a Quote.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-link\" aria-current=\"page\" href=\"#\">Home</a><a class=\"ds-nav-link\" href=\"#\">Services</a><a class=\"ds-nav-link\" href=\"#\">Commodities</a><a class=\"ds-nav-cta\" href=\"#\">Get a Quote</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:24px;background:rgba(11,26,51,.95);padding:16px 32px;border-bottom:1px solid #23304A}.ds-nav-link{padding-bottom:4px;border-bottom:2px solid transparent;font:600 14px/20px Inter,system-ui,sans-serif;letter-spacing:.5px;color:#fff;text-decoration:none;transition:color 150ms}.ds-nav-link:hover{color:#C9A24B}.ds-nav-link[aria-current=page]{color:#C9A24B;border-bottom-color:#C9A24B}.ds-nav-link:focus-visible,.ds-nav-cta:focus-visible{outline:2px solid #C9A24B;outline-offset:3px}.ds-nav-cta{margin-left:auto;border-radius:8px;background:#C9A24B;color:#0B1A33;padding:10px 24px;font:600 14px/20px Inter,system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;transition:background-color 150ms}.ds-nav-cta:hover{background:#EBC166}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Maritime Trade House",
+    "overview": "A trading house that reads as dependable at a glance. Deep navy carries the chrome, heroes and trust strips; off-white and white carry the catalogue; metallic gold is reserved for actions, icons and one italic word. Playfair Display gives headings the weight of an established firm; Inter keeps everything operational legible. The site is a working catalogue, not a brochure: every page ends one step from a quote.\n\nThe visual contract is the owner-approved Google Stitch export in `design/stitch-export/`. Tokens live in `web/src/app/globals.css` (`@theme`) and are consumed as Tailwind utilities (`bg-primary`, `text-secondary`, `rounded-ctl`, `py-section`, `text-headline-lg`). In code, `primary` = navy, `secondary` = gold, `surface` = off-white. Content (copy, lists, images, stats, CTAs, icon names) comes from Strapi; every image slot has a local Stitch photo fallback in `web/src/lib/media.ts` so no frame renders empty. It rejects the generic SaaS-blue logistics template.",
+    "keyCharacteristics": [
+      "Navy and off-white bands alternate down every page; navy opens (hero) and closes (CTA, footer).",
+      "Gold is an action and icon colour, never a background field.",
+      "Serif headings, sans UI; one italic word on the whole site.",
+      "Gently curved controls (8px) and cards (12px), hairline borders, soft navy-tinted shadows.",
+      "Single-stroke gold line icons from one set (lucide), mapped from CMS names."
+    ],
+    "rules": [
+      {
+        "name": "The Gold Is Earned Rule",
+        "body": "Gold marks something to act on or a symbol to read (button, icon, active state, the one accent word); it never fills a section or a card.",
+        "section": "colors"
+      },
+      {
+        "name": "The Deep Gold On Light Rule",
+        "body": "On off-white or white, gold text and icons use Deep Gold (#795902); Metallic Gold (#C9A24B) is for navy grounds and button fills.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Italic Rule",
+        "body": "Only the Home hero accent word (\"Stronger\", from `heroAccent`) is italic, in Playfair 400 gold. Every other heading is upright.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do use the token utilities from `globals.css` (`bg-primary`, `text-secondary`, `rounded-ctl`, `rounded-md`, `py-section`, `text-headline-lg`) rather than raw hex or pixel values.",
+      "Do alternate navy (#0B1A33) and off-white (#F7F7F5) bands, and end content pages with a navy `CtaBar` that leads to Request a Quote.",
+      "Do put a visible label above every form control and reuse `TextField`, `TextArea`, `SelectField` and `SubmitButton`.",
+      "Do read all copy, lists and images from Strapi and add a local fallback image in `lib/media.ts` for every new image slot.",
+      "Do add new icons by extending the `ICONS` map in `icon.tsx` with a lucide line icon.",
+      "Do use Deep Gold (#795902) for gold text or icons on light surfaces."
+    ],
+    "donts": [
+      "Don't set any heading in italic except the Home hero accent word.",
+      "Don't use gold as a section or card background, or introduce new hues beyond the palette.",
+      "Don't add eyebrow labels above section titles on new surfaces; the two on Home come from the approved comp and are not a pattern to extend.",
+      "Don't use placeholder-only inputs, emoji or glyph icons, or hard offset shadows.",
+      "Don't hard-code company facts (stats, certificates, addresses) or invent testimonials and client names."
+    ]
+  }
+}
