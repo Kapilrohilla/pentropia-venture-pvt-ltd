@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_shared_link_button",
+  "info": {
+    "displayName": "Link button"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "url": {
+      "type": "string",
+      "required": true
+    },
+    "variant": {
+      "type": "enumeration",
+      "enum": [
+        "primary",
+        "outline",
+        "dark"
+      ],
+      "default": "primary"
+    }
+  }
+}

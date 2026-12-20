@@ -1,0 +1,48 @@
+{
+  "collectionName": "components_shared_feature",
+  "info": {
+    "displayName": "Feature"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "icon": {
+      "type": "enumeration",
+      "enum": [
+        "globe",
+        "ship",
+        "box",
+        "building",
+        "shield",
+        "clock",
+        "tag",
+        "users",
+        "handshake",
+        "target",
+        "eye",
+        "heart",
+        "leaf",
+        "cube",
+        "crane",
+        "factory",
+        "cart",
+        "flask",
+        "certificate",
+        "scale",
+        "lock",
+        "award",
+        "bolt",
+        "headset",
+        "truck",
+        "plane",
+        "warehouse"
+      ]
+    }
+  }
+}

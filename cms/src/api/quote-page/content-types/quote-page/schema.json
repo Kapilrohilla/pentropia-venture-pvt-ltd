@@ -1,0 +1,40 @@
+{
+  "kind": "singleType",
+  "collectionName": "quote_pages",
+  "info": {
+    "singularName": "quote-page",
+    "pluralName": "quote-pages",
+    "displayName": "Request a quote page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "shared.page-hero",
+      "repeatable": false
+    },
+    "formTitle": {
+      "type": "string"
+    },
+    "illustration": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "highlights": {
+      "type": "component",
+      "component": "shared.feature",
+      "repeatable": true
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
+    }
+  }
+}

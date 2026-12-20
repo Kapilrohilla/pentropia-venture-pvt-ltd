@@ -1,0 +1,49 @@
+{
+  "collectionName": "components_shared_stat",
+  "info": {
+    "displayName": "Stat"
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "string",
+      "required": true
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "icon": {
+      "type": "enumeration",
+      "enum": [
+        "globe",
+        "ship",
+        "box",
+        "building",
+        "shield",
+        "clock",
+        "tag",
+        "users",
+        "handshake",
+        "target",
+        "eye",
+        "heart",
+        "leaf",
+        "cube",
+        "crane",
+        "factory",
+        "cart",
+        "flask",
+        "certificate",
+        "scale",
+        "lock",
+        "award",
+        "bolt",
+        "headset",
+        "truck",
+        "plane",
+        "warehouse"
+      ]
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "kind": "singleType",
+  "collectionName": "home_pages",
+  "info": {
+    "singularName": "home-page",
+    "pluralName": "home-pages",
+    "displayName": "Home page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroTitle": {
+      "type": "text",
+      "required": true
+    },
+    "heroAccent": {
+      "type": "string"
+    },
+    "heroAccentSuffix": {
+      "type": "string"
+    },
+    "heroSubtitle": {
+      "type": "text"
+    },
+    "heroImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "heroButtons": {
+      "type": "component",
+      "component": "shared.link-button",
+      "repeatable": true
+    },
+    "industriesEyebrow": {
+      "type": "string"
+    },
+    "industriesTitle": {
+      "type": "string"
+    },
+    "commoditiesEyebrow": {
+      "type": "string"
+    },
+    "commoditiesTitle": {
+      "type": "string"
+    },
+    "featuredCommodities": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::commodity.commodity"
+    },
+    "whyPartnerTitle": {
+      "type": "string"
+    },
+    "whyPartnerFeatures": {
+      "type": "component",
+      "component": "shared.feature",
+      "repeatable": true
+    },
+    "cta": {
+      "type": "component",
+      "component": "shared.cta",
+      "repeatable": false
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
+    }
+  }
+}
