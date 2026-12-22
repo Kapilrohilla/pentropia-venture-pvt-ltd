@@ -3,7 +3,7 @@ import {
   Headset, HeartHandshake, Lock, Package, Pickaxe, Pill, Plane, Scale, ShieldCheck, Ship, Store, Truck, Users,
   Eye, Warehouse, Wheat, Zap, type LucideIcon,
 } from "lucide-react";
-import type { IconName } from "@/lib/strapi";
+import type { IconName } from "@/lib/cms";
 
 /** Maps the CMS icon names to one consistent line-icon set. */
 const ICONS: Record<IconName, LucideIcon> = {

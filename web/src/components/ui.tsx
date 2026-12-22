@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties, ReactNode } from "react";
-import type { Cta, LinkButton, PageHero as PageHeroData, Stat } from "@/lib/strapi";
+import type { Cta, LinkButton, PageHero as PageHeroData, Stat } from "@/lib/cms";
 import { FALLBACK, pickImage } from "@/lib/media";
 import { Icon } from "./icon";
 

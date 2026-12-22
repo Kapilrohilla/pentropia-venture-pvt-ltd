@@ -12,7 +12,7 @@ related_targets: ["web/src/app"]
 - Audience: B2B buyers sourcing commodities; partners checking credibility.
 - Job: understand what Petropia trades and where, trust it, send a quote request or message.
 - Proof: owner's stats, service and commodity lists, regions; certificates are placeholders until scans arrive.
-- Constraints: approved Stitch export is the visual contract; all copy and images from Strapi with Stitch photos as fallbacks; no invented facts.
+- Constraints: approved Stitch export is the visual contract; all copy and images from Payload with Stitch photos as fallbacks; no invented facts.
 - Build path: code-led reproduction of the approved Stitch comps (no image generation; Stitch rasters reused).
 
 ## Direction contract

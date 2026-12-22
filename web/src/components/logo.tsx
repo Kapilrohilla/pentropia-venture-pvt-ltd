@@ -1,10 +1,9 @@
 import Image from "next/image";
-import type { Media } from "@/lib/strapi";
-import { mediaUrl } from "@/lib/media";
+import type { Media } from "@/lib/cms";
 
 /**
  * The circular PV emblem with the company name. Uses the logo uploaded in
- * Strapi (Global settings → logo) when there is one.
+ * the admin (Global settings → logo) when there is one.
  */
 export function Logo({ logo, tagline, size = "lg" }: { logo: Media | null; tagline: string | null; size?: "lg" | "sm" }) {
   const emblem = size === "lg" ? "size-12" : "size-10";
@@ -12,7 +11,7 @@ export function Logo({ logo, tagline, size = "lg" }: { logo: Media | null; tagli
     <span className="flex items-center gap-3">
       {logo ? (
         <Image
-          src={mediaUrl(logo)}
+          src={logo.url}
           alt=""
           width={48}
           height={48}

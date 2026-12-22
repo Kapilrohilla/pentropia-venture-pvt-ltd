@@ -143,7 +143,7 @@ components:
 
 A trading house that reads as dependable at a glance. Deep navy carries the chrome, heroes and trust strips; off-white and white carry the catalogue; metallic gold is reserved for actions, icons and one italic word. Playfair Display gives headings the weight of an established firm; Inter keeps everything operational legible. The site is a working catalogue, not a brochure: every page ends one step from a quote.
 
-The visual contract is the owner-approved Google Stitch export in `design/stitch-export/`. Tokens live in `web/src/app/globals.css` (`@theme`) and are consumed as Tailwind utilities (`bg-primary`, `text-secondary`, `rounded-ctl`, `py-section`, `text-headline-lg`). In code, `primary` = navy, `secondary` = gold, `surface` = off-white. Content (copy, lists, images, stats, CTAs, icon names) comes from Strapi; every image slot has a local Stitch photo fallback in `web/src/lib/media.ts` so no frame renders empty. It rejects the generic SaaS-blue logistics template.
+The visual contract is the owner-approved Google Stitch export in `design/stitch-export/`. Tokens live in `web/src/app/globals.css` (`@theme`) and are consumed as Tailwind utilities (`bg-primary`, `text-secondary`, `rounded-ctl`, `py-section`, `text-headline-lg`). In code, `primary` = navy, `secondary` = gold, `surface` = off-white. Content (copy, lists, images, stats, CTAs, icon names) comes from Payload; every image slot has a local Stitch photo fallback in `web/src/lib/media.ts` so no frame renders empty. It rejects the generic SaaS-blue logistics template.
 
 **Key Characteristics:**
 - Navy and off-white bands alternate down every page; navy opens (hero) and closes (CTA, footer).
@@ -257,7 +257,7 @@ Navy utility bar (email, phone, social circles) above a sticky navy header with 
 Every inner page opens with a navy band: CMS photo at 35% under an 80% navy wash, centred Display LG title, optional subtitle, and a Home / Page breadcrumb with the current item in gold.
 
 ### Icons (`icon.tsx`)
-Lucide line icons only, mapped from Strapi icon names, gold on navy and Deep Gold on light. Stroke 1.25 at 44-48px, 1.5 default, 1.75 at 16px. Never emoji, glyphs or filled icons.
+Lucide line icons only, mapped from Payload icon names, gold on navy and Deep Gold on light. Stroke 1.25 at 44-48px, 1.5 default, 1.75 at 16px. Never emoji, glyphs or filled icons.
 
 ### Motion
 Content reveals on scroll (fade plus 18px rise, 700ms expo-out, 70ms stagger via `--reveal-index`); the Home hero photo settles from 106% scale and the hero copy rises in sequence. All motion is behind `prefers-reduced-motion: no-preference`, and content stays visible without JavaScript.
@@ -268,7 +268,7 @@ Content reveals on scroll (fade plus 18px rise, 700ms expo-out, 70ms stagger via
 - **Do** use the token utilities from `globals.css` (`bg-primary`, `text-secondary`, `rounded-ctl`, `rounded-md`, `py-section`, `text-headline-lg`) rather than raw hex or pixel values.
 - **Do** alternate navy (#0B1A33) and off-white (#F7F7F5) bands, and end content pages with a navy `CtaBar` that leads to Request a Quote.
 - **Do** put a visible label above every form control and reuse `TextField`, `TextArea`, `SelectField` and `SubmitButton`.
-- **Do** read all copy, lists and images from Strapi and add a local fallback image in `lib/media.ts` for every new image slot.
+- **Do** read all copy, lists and images from Payload and add a local fallback image in `lib/media.ts` for every new image slot.
 - **Do** add new icons by extending the `ICONS` map in `icon.tsx` with a lucide line icon.
 - **Do** use Deep Gold (#795902) for gold text or icons on light surfaces.
 

@@ -1,10 +1,10 @@
-import { STRAPI_URL, type Media } from "./strapi";
+import type { Media } from "./cms";
 
 export type ImageSource = { src: string; alt: string; width?: number; height?: number };
 
 /**
  * Photos from the approved Stitch design. They stand in until an image is
- * uploaded for the same slot in Strapi, so the site never shows an empty frame.
+ * uploaded for the same slot in the admin panel, so the site never shows an empty frame.
  */
 export const FALLBACK = {
   heroHome: { src: "/images/hero-home.jpg", alt: "Container ship, cargo plane and truck at a port at sunset" },
@@ -43,16 +43,12 @@ const SERVICE_FALLBACK: Record<string, ImageSource> = {
   "logistics-and-supply-chain": { src: "/images/banner-port.jpg", alt: "Container port operating at night" },
 };
 
-export function mediaUrl(media: Media): string {
-  return media.url.startsWith("http") ? media.url : `${STRAPI_URL}${media.url}`;
-}
-
-/** Uploaded Strapi image if there is one, otherwise the fallback. */
+/** Uploaded image if there is one, otherwise the fallback. */
 export function pickImage(media: Media | null | undefined, fallback: ImageSource | undefined, alt?: string): ImageSource | undefined {
   if (media?.url) {
     return {
-      src: mediaUrl(media),
-      alt: media.alternativeText || alt || fallback?.alt || "",
+      src: media.url,
+      alt: media.alt || alt || fallback?.alt || "",
       width: media.width ?? undefined,
       height: media.height ?? undefined,
     };

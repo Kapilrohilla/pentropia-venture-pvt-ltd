@@ -1,6 +1,8 @@
 "use server";
 
-import { createEntry } from "@/lib/strapi";
+import config from "@payload-config";
+import { getPayload } from "payload";
+import type { ContactMessage, QuoteRequest } from "@/payload-types";
 
 export type FormState = {
   status: "idle" | "success" | "error";
@@ -33,6 +35,9 @@ function check(values: Record<string, string>, rules: Record<string, { required?
 /** Bots fill every field; people never see this one. */
 const isBot = (form: FormData) => String(form.get("website") ?? "").length > 0;
 
+/** Leaves empty optional fields out, so they are stored as empty rather than "". */
+const filled = (values: Record<string, string>) => Object.fromEntries(Object.entries(values).filter(([, v]) => v));
+
 const CONTACT_FIELDS = ["name", "email", "phone", "subject", "message"] as const;
 
 export async function sendContactMessage(_prev: FormState, form: FormData): Promise<FormState> {
@@ -51,7 +56,8 @@ export async function sendContactMessage(_prev: FormState, form: FormData): Prom
   }
 
   try {
-    await createEntry("contact-messages", values);
+    const payload = await getPayload({ config });
+    await payload.create({ collection: "contact-messages", data: filled(values) as Omit<ContactMessage, "id" | "createdAt" | "updatedAt"> });
     return { status: "success", message: "Thank you. Your message has been sent, and our team will get back to you shortly." };
   } catch (err) {
     console.error("[contact] could not save message", err);
@@ -88,7 +94,8 @@ export async function requestQuote(_prev: FormState, form: FormData): Promise<Fo
   }
 
   try {
-    await createEntry("quote-requests", values);
+    const payload = await getPayload({ config });
+    await payload.create({ collection: "quote-requests", data: filled(values) as Omit<QuoteRequest, "id" | "createdAt" | "updatedAt"> });
     return {
       status: "success",
       message: "Thank you. Your quote request has been received, and our team will get back to you shortly.",

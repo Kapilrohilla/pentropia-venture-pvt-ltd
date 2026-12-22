@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Globe, Mail, Phone } from "lucide-react";
 import { cacheLife } from "next/cache";
-import { getCommodityCategories, getGlobal, getServices, type Global } from "@/lib/strapi";
+import { getCommodityCategories, getGlobal, getServices, type Global } from "@/lib/cms";
 import { Logo } from "./logo";
 import { SiteNav, type NavItem } from "./site-nav";
 import { Container } from "./ui";

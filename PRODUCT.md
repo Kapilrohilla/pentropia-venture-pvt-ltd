@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-Next.js (App Router) website in `web/`, reading all content from the self-hosted Strapi 5 CMS in `cms/`. Chosen by the owner.
+Next.js (App Router) website in `web/`, with Payload CMS built in (`/admin`), Neon Postgres and Vercel Blob, deployed to Vercel. Chosen by the owner.
 
 ## Users
 
@@ -27,13 +27,13 @@ A single partner that covers sourcing, freight, customs and delivery across thre
 
 ## Operating Context
 
-Visitors arrive from search, referrals and trade contacts, often on desktop at work, sometimes on mobile. Quote requests and contact messages land in the Strapi admin (Quote requests, Contact messages) for the team to follow up.
+Visitors arrive from search, referrals and trade contacts, often on desktop at work, sometimes on mobile. Quote requests and contact messages land in the Payload admin (Quote requests, Contact messages) for the team to follow up.
 
 ## Capabilities and Constraints
 
 - Pages: Home, About Us, Services, Commodities, Global Network, Certifications, Contact Us, Request a Quote.
-- All copy, lists and images are editable in Strapi; the site must keep working when an image has not been uploaded yet.
-- Forms submit to Strapi's public create-only endpoints.
+- All copy, lists and images are editable in Payload; the site must keep working when an image has not been uploaded yet.
+- Forms submit through Server Actions; the public API cannot read or create entries.
 - Undecided: full registered street address, social media URLs, Blog content, real logo file.
 
 ## Brand Commitments
@@ -53,4 +53,4 @@ Visitors arrive from search, referrals and trade contacts, often on desktop at w
 
 - Credibility first: every claim on the site comes from the owner; never fabricate numbers, certificates, or locations.
 - One step to a quote: a Get a Quote action is always within reach.
-- The CMS is the source of truth: no page copy is hard-coded where Strapi holds it.
+- The CMS is the source of truth: no page copy is hard-coded where Payload holds it.
